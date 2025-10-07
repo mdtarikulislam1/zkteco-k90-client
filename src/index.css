@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Shared style */
+
+.form-div{
+    @apply flex flex-col gap-1;
+}
+
+.form-input{
+    @apply bg-gray-50 border border-gray-200 py-1 px-5 outline-none
+}
+
+.form-label{
+    @apply text-sm text-gray-500 font-semibold
+}
